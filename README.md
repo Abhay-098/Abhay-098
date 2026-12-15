@@ -52,9 +52,20 @@ I'm passionate about technology, problem-solving, and building innovative soluti
 
 ## 🌐 Connect With Me
 
-- 💻 GitHub: [Abhay-098](https://github.com/Abhay-098)
-- 📧 Email: Your Email Address
-- 💼 LinkedIn: Your LinkedIn Profile
+<p align="left">
+  <a href="https://linkedin.com/in/abhay-kumar-08962a286">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:abhaykumar.ab219@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
+📧 **Email:** abhaykumar.ab219@gmail.com
+
+💼 **LinkedIn:** [Abhay Kumar](https://linkedin.com/in/abhay-kumar-08962a286)
+
+💻 **GitHub:** [Abhay-098](https://github.com/Abhay-098)
 
 ---
 
